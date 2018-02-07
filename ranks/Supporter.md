@@ -3,7 +3,7 @@ title: Supporter
 description: 'Our lowest rank, we appreciate every bit you can give.'
 amount: '5'
 rankRewards:
-  - amount: '20'
+  - amount: '25'
     reward: Colors
   - amount: '2'
     reward: ExtraBuoyCores
